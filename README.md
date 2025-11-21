@@ -22,6 +22,12 @@ This AWS CDK project deploys a comprehensive solution for categorizing inbound W
 - [Testing](#testing)
 - [Cleanup](#cleanup)
 
+## Demo
+
+![WhatsApp Analytics Demo](WhatsApp-Analytics-Demo.gif)
+
+*Live demonstration of the WhatsApp Analytics solution showing real-time message categorization and CloudWatch metrics dashboard*
+
 ## Use Cases
 
 This solution is particularly useful for:
